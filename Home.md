@@ -55,10 +55,16 @@ SS6ConverterVer2_CUI -i (入力sspjファイル名) -o (出力ssfb2ファイル�
 
 ## 出力ファイルについて
 
-出力ファイルには、.sspj に登録された全ての *.ssae *.ssce *.ssee ファイルが変換され含まれています。  
+出力ファイルには、.sspj に登録された全ての *.ssae *.ssce *.ssee *.ssqe ファイルが変換され含まれています。  
 参照イメージ(画像ファイル)は含まれませんのでプレイヤー側で利用する際に適切な場所へ配置するようにしてください。  
 
-## <a name="gokansei">プレイヤーとの互換性について  
+## <a name="gokansei">互換性
+
+#### SpriteStudio エディタとの互換性
+
+- v1.0: SpriteStudio Ver.6.6.0 までの機能に対応しています。
+
+#### SpriteStudio プレイヤーとの互換性
 
 2021/03/29時点で対応するプレイヤーは SS6Player for CPP および SS6Player for Switch のみです。  
 現在 SS6Player for Web の対応を進めております。
