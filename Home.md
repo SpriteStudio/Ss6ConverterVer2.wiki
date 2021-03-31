@@ -28,7 +28,7 @@ Ss6ConverterVer2 は OPTPiX SpriteStudio 6 で製作したアニメーション�
 
 ## <a name="download">ダウンロード
 
-[releases](https://github.com/SpriteStudio/Ss6ConverterVer2/releases) からアーカイブをダウンロードしてください。
+[releases](https://github.com/SpriteStudio/Ss6ConverterVer2/releases) からアーカイブ(AssetsのSource code(zip))をダウンロードしてください。
 
 最新版は [こちら](https://github.com/SpriteStudio/Ss6ConverterVer2/releases/latest) になります。
 
