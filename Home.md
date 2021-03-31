@@ -1,12 +1,12 @@
 # Ss6ConverterVer2
 
-## 概要
+## <a name="about">概要
 
 Ss6ConverterVer2 は OPTPiX SpriteStudio 6 で製作したアニメーションデータをランタイム用の形式(ssfb2)に変換するコンバータです。  
 このコンバータが出力するデータは汎用目的であり、特定のプレイヤー専用のデータを出力するものではありません。  
 2021/03/26時点では SS6Player for CPP が対応しています。
 
-## Ss6Converterとの違い
+### Ss6Converterとの違い
 
 以下の変更によりデータサイズが小さくなっています。
 
@@ -16,23 +16,23 @@ Ss6ConverterVer2 は OPTPiX SpriteStudio 6 で製作したアニメーション�
 1. パーツ数の多いインスタンスや、パーティクル数の多いエフェクトデータにおいては大幅に削減されます。
 1. SS6Player for Unity インポータと同様の圧縮ロジック(CPE)を採用し、変化点の少ないフレームのデータが更に縮小されます。
 
-## ライセンス
+## <a name="license">ライセンス
 
 本プログラムのライセンスは [LISENCE](../../LICENSE) です。  
 本プログラムが依存しているサードパーティライブラリのライセンスは [ThirdPartyLicenses.md](../../ThirdPartyLicenses.md) を参照してください。
 
-## 取得方法
+## <a name="environment">動作環境
+
+- Windows: 10 (x64)
+- macOS: 現在対応していません。(2021/03/26時点)
+
+## <a name="download">ダウンロード
 
 [releases](https://github.com/SpriteStudio/Ss6ConverterVer2/releases) からアーカイブをダウンロードしてください。
 
 最新版は [こちらに](https://github.com/SpriteStudio/Ss6ConverterVer2/releases/latest) になります。
 
-## <a name="behavior">動作環境  
-
-- Windows: 10 (x64)
-- macOS: 現在対応していません。(2021/03/26時点)
-
-## 使用手順
+## <a name="use">使用手順
 
 コマンドプロンプトを起動し、以下の様に入力し実行します。  
 
@@ -58,7 +58,7 @@ SS6ConverterVer2_CUI -i (入力sspjファイル名) -o (出力ssfb2ファイル�
 出力ファイルには、.sspj に登録された全ての *.ssae *.ssce *.ssee *.ssqe ファイルが変換され含まれています。  
 参照イメージ(画像ファイル)は含まれませんのでプレイヤー側で利用する際に適切な場所へ配置するようにしてください。  
 
-## <a name="gokansei">互換性
+## <a name="compatibility">互換性
 
 #### SpriteStudio エディタとの互換性
 
