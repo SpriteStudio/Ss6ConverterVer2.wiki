@@ -59,12 +59,11 @@ SS6ConverterVer2_CUI -i (入力sspjファイル名) -o (出力ssfb2ファイル�
 
 #### SpriteStudio エディタとの互換性
 
-- v1.0: SpriteStudio Ver.6.6.0 までの機能に対応しています。
+- v1.0.0: SpriteStudio Ver.6.6.0 までの機能に対応しています。
 
 #### SpriteStudio プレイヤーとの互換性
 
-2021/03/29時点で対応するプレイヤーは SS6Player for CPP および SS6Player for Switch のみです。  
-現在 SS6Player for Web の対応を進めております。
+- 2021/03/29：本コンバータが出力するデータに対応するプレイヤーは SS6Player for CPP および SS6Player for Switch です。現在 SS6Player for Web の対応を進めております。
 
 ## <a name="inquiry">お問い合わせ
 
