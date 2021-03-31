@@ -31,7 +31,7 @@ Ss6ConverterVer2 は OPTPiX SpriteStudio 6 で製作したアニメーション�
 
 最新版は [こちら](https://github.com/SpriteStudio/Ss6ConverterVer2/releases/latest) です。
 
-## <a name="use">使用手順
+## <a name="usage">使用手順
 
 コマンドプロンプトを起動し、以下の様に入力し実行します。  
 
