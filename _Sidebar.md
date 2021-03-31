@@ -11,7 +11,7 @@
 - [ダウンロード](Home#download)
 
 ### 使い方
-- [使用手順](Home#use)
+- [使用手順](Home#usage)
 
 ### 互換性
 - [SpriteStudioエディタ/プレイヤーとの互換性](Home#compatibility)
