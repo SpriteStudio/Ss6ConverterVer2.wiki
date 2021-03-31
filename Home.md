@@ -18,8 +18,8 @@ Ss6ConverterVer2 は OPTPiX SpriteStudio 6 で製作したアニメーション�
 
 ## <a name="license">ライセンス
 
-本プログラムのライセンスは [LISENCE](https://github.com/SpriteStudio/Ss6ConverterVer2/blob/master/LICENSE) です。  
-本プログラムが依存している[サードパーティライブラリのライセンス](ThirdPartyLicenses) をご覧ください。
+本プログラムのライセンスについては[LICENSE](https://github.com/SpriteStudio/Ss6ConverterVer2/blob/master/LICENSE)をご覧ください。  
+本プログラムが依存しているサードパーティライブラリのライセンスについては[ThirdPartyLicenses](ThirdPartyLicenses)をご覧ください。
 
 ## <a name="environment">動作環境
 
