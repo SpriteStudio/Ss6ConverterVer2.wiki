@@ -23,7 +23,7 @@ Ss6ConverterVer2 は OPTPiX SpriteStudio 6 で製作したアニメーション�
 ## <a name="environment">動作環境
 
 - Windows: 10 (x64)
-- macOS: 現在対応していません。(2021/03/26時点)
+- macOS: 追って対応する予定です。(2021/03/26時点)
 
 ## <a name="download">ダウンロード
 
