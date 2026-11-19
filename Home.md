@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> 後継の **SpriteStudio SDK** の `ssconverter-cli` と、**SSConverter GUI** へ移行してください。
+>
+> - コマンドライン → [`ssconverter-cli`](https://github.com/cri-middleware/SpriteStudio-SDK/blob/HEAD/cli/README.ja.md)
+> - デスクトップアプリ → [SSConverter GUI](https://github.com/cri-middleware/SSConverterGUI)
+>
+> 出力は `.ssfb2` ではなく `.ssab` で、新しい世代の Player が読みます。変換の手順は [スタンドアロンツールで変換する](https://cri-middleware.github.io/SpriteStudio-Docs/ja/overview/convert-with-a-standalone-tool/) を参照してください。
+
 # Ss6ConverterVer2
 
 ## <a name="about">概要
@@ -66,8 +74,7 @@ SS6ConverterVer2_CUI -i (入力sspjファイル名) -o (出力ssfb2ファイル�
 
 ## <a name="inquiry">お問い合わせ
 
-ご質問、ご要望、不具合のご報告は [Issues](../issues) に投稿してください。  
-非公開でのお問い合わせを希望される場合は、[ヘルプセンター](https://www.webtech.co.jp/help/ja/spritestudio7/inquiries/ssplayer_tool/) よりお寄せください。  
+ご質問、ご要望、不具合のご報告は [ヘルプセンター](https://www.webtech.co.jp/help/ja/spritestudio7/inquiries/ssplayer_tool/) よりお寄せください。  
 再現データなどの送付が必要な場合も、上記ヘルプセンター経由でファイルを送信してください。
 
 ========================================================
