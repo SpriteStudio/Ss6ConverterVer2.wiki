@@ -2,6 +2,7 @@
 - [ssconverter-cli](https://github.com/cri-middleware/SpriteStudio-SDK/blob/HEAD/cli/README.ja.md)
 - [SSConverter GUI](https://github.com/cri-middleware/SSConverterGUI)
 - [スタンドアロンツールで変換する](https://cri-middleware.github.io/SpriteStudio-Docs/ja/overview/convert-with-a-standalone-tool/)
+- [SpriteStudio Docs](https://cri-middleware.github.io/SpriteStudio-Docs/ja/)
 
 ### はじめに
 - [概要](Home#about)
